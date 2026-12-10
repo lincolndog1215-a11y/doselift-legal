@@ -38,49 +38,81 @@
 <main>
 
 <h1>DoseLift Privacy Policy</h1>
-<p class="updated">Last updated: December 2, 2026</p>
 
-<p>DoseLift: GLP-1 Health Tracker ("DoseLift", "the app") is published by Kyle Roth. This policy explains what the app stores, what leaves your device, and your choices. DoseLift has no ads, no third-party analytics or crash-reporting tools, and no tracking across other companies' apps or websites. It does keep a few anonymous usage counts of its own, described below, which you can turn off. We do not sell your data.</p>
+<p class="updated">Last updated: December 10, 2026</p>
+
+<p>DoseLift: GLP-1 Health Tracker ("DoseLift", "the app") is published by Kyle Roth. This policy explains what the app stores, what leaves your device, and your choices. DoseLift has no ads, no third-party analytics or crash-reporting tools, and no tracking across other companies' apps or websites. It does keep anonymous usage counts of its own, described below, which you can turn off. We do not sell your data.</p>
 
 <h2>Data that stays on your device</h2>
-<p>Your profile (such as name or nickname, sex, birthday, height and weight), medication name, dose and dose log, weigh-ins, workouts, food log, goals, reminder settings and preferences are stored on your device. We do not keep a copy of them on our servers. Deleting the app deletes this data.</p>
+
+<p>Your profile (such as name or nickname, sex, age range or birthday, height and weight), medication name, dose and dose log, injection sites, side effect check-ins, weigh-ins, workouts, routines, food log, supplements, goals and preferences are stored on your device. We do not keep a copy of them on our servers. The only exceptions are the things described in this policy: what you send when you use food search, AI food photos or AI meal ideas, and the age range and sex choice in the anonymous usage counts.</p>
+
+<p>If you back up your iPhone, for example to iCloud, Apple's backup may include this data, under Apple's terms. Deleting the app removes it from your phone. It does not delete your anonymous server account: use "Delete account and data" in the app first.</p>
+
+<p>You can export what you have logged as CSV files in Settings, Show all, Manage my data.</p>
 
 <h2>Apple Health (optional)</h2>
-<p>If you allow it, DoseLift reads date of birth, biological sex, height, weight, step count, active energy and workouts from Apple Health, and writes your weigh-ins and the calories, protein, carbs, fat and fiber you log. You choose each data type in the iOS permission sheet and can change it any time in Settings. Apple Health data is used on your device and is not sent to our servers.</p>
+
+<p>If you allow it, DoseLift reads your weight, workouts and their active energy from Apple Health, to bring in your weigh-ins and workout list. It writes your weigh-ins and the calories, protein, carbs, fat and fiber you log. You choose each data type in the iOS permission sheet and can change it any time in your iPhone's settings. Apple Health data is used on your device. It is not sent to our servers, and it is never used for advertising.</p>
+
+<p>Version 1.0 also asks to read date of birth, biological sex, height and step count, to help fill in setup. Version 1.1 does not.</p>
 
 <h2>Features that use our servers</h2>
-<p>These features send limited information off your device so they can work:</p>
 
-<p><strong>Food search and barcode scan.</strong> The text you search for or the barcode number is sent to our server, which looks it up in public food databases (USDA FoodData Central, FatSecret and Open Food Facts). Those services see our server, not your device. Results are kept in a shared cache that is not tied to you and is deleted automatically after a limited time (between 23 hours and 30 days, depending on the type of result).</p>
+<p>These features send limited information off your device so they can work.</p>
 
-<p><strong>AI meal photo and AI meal ideas (optional, off until you allow it).</strong> Only after you allow AI in Settings, a meal photo (resized, with location and camera details removed) or your remaining calorie and macro targets, meal type, diet style, meals per day, eating preferences and foods to avoid are sent through our server to Anthropic, our AI provider, to produce the estimate or suggestions. Your name, weight, medication, dose, workouts, Health data and anonymous ID are not sent. Our server does not store the photo or the request. Anthropic deletes these requests from its systems within 30 days, except where it must keep them to enforce its usage policy or to comply with the law, and handles them under its own terms. We cannot delete them from Anthropic earlier. You can turn AI off any time in Settings &gt; Privacy.</p>
+<p><strong>Food search and barcode scan.</strong> The text you search for or the barcode number is sent to our server, which looks it up in public food databases (USDA FoodData Central, FatSecret and Open Food Facts). Those services see our server, not your device. Results are kept in a shared cache that is not tied to you and is deleted automatically after a limited time (between 23 hours and 30 days, depending on the type of result). We also count how often each food is logged, so common foods rank higher. Those counts hold no user data.</p>
 
-<p>These requests use a random anonymous ID created by the app, not your name or email. We keep per-day counts of photo analyses, searches and meal plans against that ID to enforce daily limits. They are kept until you delete your account and data in the app (see "Deleting your account and data" below). To stop abuse we also keep short-term request counts that use a one-way hashed form of your network address. We never store the address itself, and these records are not linked to your account. Our hosting provider (Supabase) may also see your IP address when a request arrives and keeps its own platform logs for a short period set by the provider. Your anonymous ID is shown in Settings &gt; Privacy.</p>
+<p><strong>AI meal photo and AI meal ideas (optional, off until you allow it).</strong> Only after you allow AI, a meal photo (resized, with location and camera details removed), or your remaining calorie and macro targets, meal type, time until a planned workout, diet style, meals per day, eating preferences and foods to avoid, are sent through our server to Anthropic, our AI provider, to produce the estimate or the suggestions. Your name, weight, medication, dose, workout log, Apple Health data and anonymous ID are not sent. Our server does not store the photo or the request. Anthropic deletes these requests from its systems within 30 days, except where it must keep them to enforce its usage policy or to comply with the law, and handles them under its own terms. We cannot delete them from Anthropic earlier. You can turn AI off any time in Settings, Show all, Privacy settings.</p>
+
+<p><strong>Your anonymous ID.</strong> These requests use a random anonymous ID created by the app, not your name or email. We keep per-day counts of photo analyses, searches and meal plans against that ID to enforce daily limits. They are kept until you delete your account and data in the app. Your anonymous ID is shown in Settings, Show all, Your anonymous ID.</p>
+
+<p><strong>Hashed network addresses.</strong> To stop abuse we keep short-term request counts that use a one-way hashed form of your network address. We do not store the address itself, and these records are not linked to your account or your anonymous ID. This applies to the features above and to the anonymous usage counts. Our hosting provider (Supabase) also sees your IP address when a request arrives and keeps its own platform logs for a short period set by the provider.</p>
 
 <h2>Anonymous usage counts</h2>
-<p>DoseLift counts how people move through the app so we can fix what is confusing. When you use the app it records which setup screens were shown, whether setup was finished, whether the subscription screen was shown, whether a purchase was started or finished and for which plan, and the days the app was opened. It also records the first time you use some features (for example the camera food scan, label or barcode scan, food search, meal ideas, the fuel timer, starting a workout, or opening Insights), and whether you have saved a log, but never what you logged. It records that a problem was shown (for example a photo could not be read, a search found nothing, or a purchase did not go through), without any details or anything you typed. It records that the one-time special offer screen was shown.</p>
 
-<p>Each count is stored with the app version, a time, and a random ID made on your phone. The ID is not your anonymous server ID, your name, your email or a device identifier, and we do not link it to anything else. We never record your answers, health information, medication, doses, weights, calories, anything you type, or Apple Health data. Some setup screens only appear for some people, so no count is recorded for those screens.</p>
+<p>DoseLift counts how people move through the app so we can fix what is confusing. It records:</p>
 
-<p>We do not use these counts for advertising, we do not share them, and we do not track you across other apps or websites. Counts are kept for 120 days and then deleted automatically. You can turn this off in Settings &gt; Privacy settings. Turning it off stops the counts and removes the random ID from your phone. Counts already recorded are deleted automatically after 120 days, or at once if you delete your account and data in the app.</p>
+<ul>
+  <li>which setup screens were shown and whether setup was finished</li>
+  <li>whether the subscription screen or the one-time special offer screen was shown, and whether a purchase was started or finished and for which plan</li>
+  <li>the days the app was opened</li>
+  <li>the first time you use some features (for example the camera food scan, label or barcode scan, food search, meal ideas, the fuel timer, starting a workout or opening Progress), and whether you have saved a log, but never what you logged</li>
+  <li>that a problem was shown (for example a photo could not be read, a search found nothing or a purchase did not go through), without any details or anything you typed</li>
+</ul>
+
+<p>In version 1.1 and later, when you finish setup it also records an age range (for example 25-34) and the sex you chose in setup, which the app uses for the calorie formula (male, female, other, prefer not to say, or not given). The age range is the one you pick in setup, or, if the app asked you for a birthday, one worked out on your phone from it. A birthday and your exact age are never sent.</p>
+
+<p>Each count is stored with the app version, a time, and a random ID made on your phone. That ID is not your anonymous server ID, your name, your email or a device identifier, and we do not link it to anything else. Apart from that age range and that sex choice, we never record your answers, health information, medication, doses, weights, calories, anything you type, or Apple Health data. Some setup screens only appear for some people, so no count is recorded for those screens.</p>
+
+<p>We do not use these counts for advertising, we do not share them, and we do not track you across other apps or websites. They are kept for 120 days and then deleted automatically. You can turn them off in Settings, Show all, Privacy settings, "Share anonymous usage counts". Turning it off stops the counts and removes the random ID from your phone. Counts already recorded are deleted automatically after 120 days, or at once if you delete your account and data in the app.</p>
 
 <h2>Subscriptions</h2>
+
 <p>Purchases are handled by Apple. We use RevenueCat to manage subscriptions. RevenueCat receives purchase and renewal information, receipts, its own random anonymous app user ID, the app version, and device and operating system details needed to validate a purchase, plus paywall events such as which screen was shown. We do not pass it your name, email, or any health, dose, weight, workout or food data. Apple processes your payment, and we never see your card details.</p>
 
-<h2>Camera and notifications</h2>
-<p>The camera is used only to photograph meals, read nutrition labels and scan barcodes. Nutrition labels are read on your device, and the label image is not uploaded. Notifications (dose and weigh-in reminders and a few first-week tips) are scheduled locally on your device.</p>
+<h2>Camera and photos</h2>
+
+<p>The camera is used only to photograph meals, read nutrition labels and scan barcodes. You can also choose a photo you already have. Nutrition labels are read on your device, and the label image is not uploaded. A meal photo is sent only as described under AI meal photo above.</p>
+
+<h2>Notifications</h2>
+
+<p>DoseLift version 1.1 and later does not send notifications and does not ask for permission to. Version 1.0 can schedule dose and weigh-in reminders and a few first-week tips on your device. Updating removes them.</p>
 
 <h2 id="deleting">Deleting your account and data</h2>
-<p>You can delete everything in the app: Settings, Data, Manage my data, Delete account and data. You see what is deleted and what stays, then confirm. This cannot be undone.</p>
+
+<p>You can delete everything in the app: Settings, Show all, Delete account and data. You see what is deleted and what stays, then confirm. This cannot be undone.</p>
 
 <h3>What is deleted</h3>
+
 <ul>
-  <li>On your phone: your doses, weigh-ins, workouts, food log, side effect check-ins, supplements, settings and reminders.</li>
-  <li>On our servers: your anonymous account, the daily usage counts tied to it (photo estimates, meal ideas and food searches), the short-term request records that contain your anonymous ID, and the anonymous usage counts that go with your random ID. We delete these first, and then your phone.</li>
+  <li>On your phone: your doses, weigh-ins, workouts, routines, food log, side effect check-ins, supplements and settings.</li>
+  <li>On our servers: your anonymous account, the daily counts tied to it (photo estimates, meal ideas and food searches), the short-term request records that contain your anonymous ID, and the anonymous usage counts that go with your random ID. We delete these first, and then your phone.</li>
   <li>If you have no internet, nothing is deleted until you choose "Delete on this phone only". Then your phone is cleared straight away and DoseLift deletes your server data the next time it opens with a connection.</li>
 </ul>
 
 <h3>What is not deleted</h3>
+
 <ul>
   <li>Your subscription. It stays active, and you keep being charged, until you cancel it in your Apple settings. Deleting your data does not cancel it. The app links to Manage subscription.</li>
   <li>Apple Health data. Entries DoseLift saved to Apple Health stay there unless you turn on "Also remove what DoseLift saved to Apple Health" before deleting. That removes only entries DoseLift saved. Anything from other apps, or typed into Health, stays. You can also remove entries in the Health app.</li>
@@ -89,31 +121,41 @@
   <li>Anything sent to our AI provider while you used a food photo or meal ideas feature. We do not store those requests. Anthropic deletes them from its systems within 30 days, except where it must keep them to enforce its usage policy or comply with the law.</li>
 </ul>
 
-<h3>How long we keep server data</h3>
+<p>If you can't open Settings (for example because your subscription has ended) or no longer have the app, email us and include your anonymous ID if you have it.</p>
+
+<h2>How long we keep server data</h2>
+
 <div class="table-wrap">
 <table>
   <thead>
     <tr><th>Data</th><th>How long</th></tr>
   </thead>
   <tbody>
-    <tr><td>Your anonymous account and daily usage counts</td><td>Until you delete your account in the app. Deleted immediately when you do</td></tr>
-    <tr><td>Anonymous usage counts (a random install ID with which setup screens were shown, whether the subscription screen was shown, whether a purchase was started or finished and for which plan, the days the app was opened, the first time some features were used, whether a log was saved, that a problem was shown, and that the one-time special offer screen was shown)</td><td>120 days, then deleted automatically. Deleted at once when you delete your account</td></tr>
+    <tr><td>Your anonymous account and daily counts</td><td>Until you delete your account in the app. Deleted immediately when you do</td></tr>
+    <tr><td>Anonymous usage counts, including the age range and sex</td><td>120 days, then deleted automatically. Deleted at once when you delete your account</td></tr>
     <tr><td>Short-term request records with your anonymous ID</td><td>Deleted when you delete your account. Otherwise cleared automatically, usually within a few days</td></tr>
-    <tr><td>Short-term request records with your network address</td><td>We never store your address. We store a one-way hashed form of it, with a request count, to stop abuse. These are cleared automatically, usually within a few days, and are not linked to your account</td></tr>
+    <tr><td>Short-term request records with a hashed network address</td><td>Cleared automatically, usually within a few days. Not linked to your account</td></tr>
     <tr><td>Food search results cache and food popularity counts</td><td>Not tied to you. Search results are cleared automatically after at most 30 days (23 hours for some sources). Popularity counts hold no user data</td></tr>
     <tr><td>Our function logs</td><td>One line per request: which function, the result, how long it took and a token count. No user ID, address or content. Kept for the period our hosting provider's plan allows</td></tr>
-    <tr><td>Hosting provider logs</td><td>Our hosting provider, Supabase, keeps its own platform logs, which can include connection details such as network addresses, for a short period set by the provider</td></tr>
+    <tr><td>Hosting provider logs</td><td>Supabase keeps its own platform logs, which can include connection details such as network addresses, for a short period set by the provider</td></tr>
   </tbody>
 </table>
 </div>
 
+<h2>If you email us</h2>
+
+<p>We receive your email address and what you write, and use them only to answer you.</p>
+
 <h2>Children</h2>
+
 <p>DoseLift is intended for adults 18 and over. We do not knowingly collect data from children.</p>
 
 <h2>Not medical advice</h2>
+
 <p>DoseLift is a tracking tool. It does not provide medical advice or recommend or calculate doses. Talk to your prescriber about your medication.</p>
 
 <h2>Changes and contact</h2>
+
 <p>If we change this policy we will update the date above. Questions or requests: <a href="mailto:doselift@gmail.com">doselift@gmail.com</a>.</p>
 
 </main>
